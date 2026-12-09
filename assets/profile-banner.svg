@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Guy Dahan</title>
+  <desc id="banner-desc">Guy Dahan — Agentic AI at NVIDIA Developer Programs and founder of Bulkhead Studio.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#11151B"/>
+      <stop offset="100%" stop-color="#090C10"/>
+    </linearGradient>
+    <radialGradient id="aura" gradientUnits="userSpaceOnUse" cx="1060" cy="130" r="210">
+      <stop offset="0%" stop-color="#5AC89B" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#76B900" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#3F9972" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECEFF4"/>
+      <stop offset="100%" stop-color="#B9C2CE"/>
+    </linearGradient>
+    <linearGradient id="ring-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5AC89B" stop-opacity="0.30"/>
+      <stop offset="52%" stop-color="#ECEFF4" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#76B900" stop-opacity="0.20"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1279" height="259" rx="18" fill="url(#surface)" stroke="#252A35" stroke-width="1"/>
+  <rect x="1" y="1" width="1278" height="258" rx="17.5" fill="url(#aura)"/>
+
+  <!-- Left: identity wordmark & role -->
+  <g transform="translate(88 0)">
+    <rect x="0" y="72" width="34" height="3" rx="1.5" fill="#5AC89B" opacity="0.95"/>
+    <text x="-2" y="138" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', sans-serif" font-size="60" font-weight="700" letter-spacing="-2.0"><tspan fill="#ECEFF4">Guy Dahan</tspan><tspan fill="#4A5568" font-weight="400" letter-spacing="0"> / </tspan><tspan fill="#5AC89B" font-weight="600" font-size="42" letter-spacing="-1.0">@Guydada</tspan></text>
+    <text x="1" y="186" fill="#8F9AA8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', sans-serif" font-size="20.5" font-weight="400">Agentic AI @ NVIDIA<tspan fill="#5AC89B" dx="9">·</tspan><tspan dx="9">Founder, Bulkhead Studio</tspan><tspan fill="#5AC89B" dx="9">·</tspan><tspan dx="9">Local AI &amp; Native Systems</tspan></text>
+  </g>
+
+  <!-- Right: minimal precision geometric monogram mark -->
+  <g transform="translate(1060 130)">
+    <circle cx="0" cy="0" r="82" fill="none" stroke="url(#ring-rim)" stroke-width="1"/>
+    <path d="M -38 -48 H 38 L 52 -34 V -12 H 26 V -24 H -26 V 24 H 26 V 8 H 4 V -10 H 52 V 34 L 38 48 H -38 L -52 34 V -34 Z" fill="url(#metal)"/>
+    <circle cx="0" cy="0" r="7" fill="#5AC89B"/>
+  </g>
+</svg>
